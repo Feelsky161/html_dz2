@@ -1,0 +1,88 @@
+/* Сброс стилей */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Шапка */
+header {
+    background-color: #8B008B;
+    padding: 10px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Меню */
+nav {
+    background-color: #8B008B;
+    padding: 10px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Контейнер для боковых панелей и основного контента */
+.container {
+    display: flex;
+    gap: 10px; /* Отступы между элементами */
+    flex-wrap: wrap; /* Позволяет элементам переноситься при нехватке места */
+    padding: 10px;
+}
+
+/* Левые боковые панели (ASIDE 1 и ASIDE 2) */
+.aside-left {
+    background-color: #D8BFD8;
+    padding: 10px;
+    width: 15%; /* Ширина боковых панелей */
+    min-height: 200px; /* Минимальная высота для визуального баланса */
+}
+
+.aside-1, .aside-2 {
+    margin-bottom: 10px; /* Отступ между панелями */
+}
+
+/* Основной контент (MAIN CONTENT) */
+main {
+    flex: 1; /* Занимает оставшееся пространство */
+    background-color: #D8BFD8;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Отступы между секциями */
+}
+
+/* Блоки внутри основного контента */
+section {
+    background-color: #E6E6FA;
+    padding: 10px;
+    border-radius: 5px; /* Скругление углов для визуального эффекта */
+}
+
+/* Правая боковая панель (ASIDE 3) */
+.aside-right {
+  width: 15%;
+  background-color: #D8BFD8;
+  padding: 10px;
+  min-height: 200px;
+  display: flex;           /* превращаем контейнер в flex-контейнер */
+  flex-direction: column;  /* располагаем элементы (буквы) вертикально */
+  align-items: center;     /* центрируем буквы по горизонтали */
+  justify-content: center; /* центрируем буквы по вертикали */
+  gap: 5px;               /* расстояние между буквами (опционально) */
+}
+
+/* Футер */
+footer {
+    background-color: #8B008B;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    margin-top: auto; /* Фиксирует футер внизу страницы */
+}

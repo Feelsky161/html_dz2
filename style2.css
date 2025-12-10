@@ -1,0 +1,49 @@
+
+/* Сброс стандартных отступов и маркеров списка */
+.vertical-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Контейнер меню */
+.vertical-menu {
+    width: 200px; /* Ширина меню */
+    background-color: #6d0202a8; /* Тёмный фон меню */
+}
+
+/* Стили для пунктов меню (li) */
+.vertical-menu li {
+    border-bottom: 1px solid #555; /* Разделительная линия */
+}
+
+/* Стили для ссылок внутри пунктов меню */
+.vertical-menu a {
+    display: block; /* Делает ссылку блочным элементом */
+    padding: 12px 20px; /* Отступы внутри пункта меню */
+    color: white; /* Цвет текста */
+    text-decoration: none; /* Убираем подчёркивание */
+    transition: background-color 0.3s; /* Плавный переход фона */
+}
+
+/* Стили для иконок */
+.fas {
+    display: inline-block;
+    width: 24px; /* Размер иконки */
+    height: 24px;
+    margin-right: 10px; /* Отступ между иконкой и текстом */
+    vertical-align: middle; /* Выравнивание иконки по вертикали */
+    
+}
+
+/* Псевдоклассы для иконок (можно использовать SVG или FontAwesome) */
+.fa-edit.edit { background: url('edit.png') no-repeat center; }
+.fa-edit.favorites { background: url('favorites.png') no-repeat center; }
+.fa-edit.history { background: url('history.png') no-repeat center; }
+.fa-edit.security { background: url('security.png') no-repeat center; }
+.fa-edit.settings { background: url('settings.png') no-repeat center; }
+
+/* Изменение фона при наведении курсора (как на скриншоте) */
+.vertical-menu a:hover {
+    background-color: #222; /* Тёмный фон при наведении */
+}
